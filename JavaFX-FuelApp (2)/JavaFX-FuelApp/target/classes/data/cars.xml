@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cars>
+  <make name="Ferrari">
+    <model>250 GTO</model>
+    <model>F355 Berlinetta</model>
+    <model>512 TR</model>
+    <model>575M Maranello</model>
+    <model>Dino 246 GT</model>
+    <model>Enzo Ferrari</model>
+    <model>F40</model>
+    <model>F50</model>
+    <model>288 GTO</model>
+    <model>360 Challenge Stradale</model>
+    <model>F50 GT</model>
+    <model>430 Scuderia</model>
+    <model>F40 Competizione</model>
+    <model>250 Testa Rossa</model>
+    <model>599XX</model>
+    <model>458 Italia</model>
+    <model>LaFerrari</model>
+    <model>F12tdf</model>
+    <model>512 S</model>
+    <model>458 Speciale</model>
+    <model>500 Mondial</model>
+    <model>488 GTB</model>
+    <model>F8 Tributo</model>
+    <model>Monza SP2</model>
+  </make>
+  <make name="Porsche">
+    <model>911 Carrera RS</model>
+    <model>911 GT2</model>
+    <model>911 GT3</model>
+    <model>911 Turbo 3.3</model>
+    <model>914/6</model>
+    <model>944 Turbo</model>
+    <model>Carrera GT</model>
+    <model>911 GT1 Strassenversion</model>
+    <model>550 Spyder</model>
+    <model>917/20 #23</model>
+    <model>718 Cayman GTS</model>
+    <model>911 Carrera S</model>
+    <model>Motorsport 935</model>
+    <model>911 Speedster</model>
+  </make>
+  <make name="Mercedes-Benz">
+    <model>300 SL Coupé</model>
+    <model>C 32 AMG</model>
+    <model>CLK GTR</model>
+    <model>SL 65 AMG Black Series</model>
+    <model>300 SLR</model>
+    <model>#63 Sauber-Mercedes C 9</model>
+    <model>SLS AMG</model>
+  </make>
+  <make name="Chevrolet">
+    <model>Camaro 35th Anniversary Super Sport</model>
+    <model>Camaro Super Sport Coupe</model>
+    <model>Chevelle Super Sport 454</model>
+    <model>Corvette Stingray 427</model>
+    <model>Corvette Z06</model>
+    <model>Corvette ZR-1</model>
+    <model>Camaro IROC-Z</model>
+    <model>El Camino Super Sport 454</model>
+    <model>Impala Super Sport 409</model>
+    <model>Corvette Stingray Coupe</model>
+  </make>
+  <make name="Nissan">
+    <model>Fairlady Z 432</model>
+    <model>Fairlady Z</model>
+    <model>Fairlady Z Version S Twin Turbo</model>
+    <model>Silvia CLUB K's</model>
+    <model>Silvia K's</model>
+    <model>Silvia Spec-R</model>
+    <model>Skyline GT-R V-Spec</model>
+    <model>Skyline GT-R V-Spec II</model>
+    <model>Skyline 2000GT-R</model>
+    <model>R390 (GT1)</model>
+    <model>GT-R (R35)</model>
+    <model>370Z Nismo</model>
+  </make>
+  <make name="Toyota">
+    <model>Celica Sport Specialty II</model>
+    <model>MR2 GT</model>
+    <model>Sprinter Trueno GT Apex</model>
+    <model>Supra 2.0 GT</model>
+    <model>Supra RZ</model>
+    <model>Celica GT-Four ST205</model>
+    <model>86</model>
+    <model>GR Supra</model>
+    <model>86 TRD SE</model>
+  </make>
+  <make name="Honda">
+    <model>Civic Type R</model>
+    <model>CR-X SiR</model>
+    <model>NSX-R</model>
+    <model>S800</model>
+    <model>RA300</model>
+  </make>
+  <make name="BMW">
+    <model>M3</model>
+    <model>M3-GTR</model>
+    <model>M1</model>
+    <model>M635 CSi</model>
+    <model>2002 Turbo</model>
+    <model>M5</model>
+    <model>M6 Coupé '10</model>
+    <model>1 Series M Coupé</model>
+    <model>M4 Coupé</model>
+    <model>i8</model>
+  </make>
+  <make name="Lamborghini">
+    <model>Countach LP5000 QV</model>
+    <model>Diablo GTR</model>
+    <model>Diablo SV</model>
+    <model>Miura P400</model>
+    <model>Reventon</model>
+    <model>Murciélago LP 670-4 SV</model>
+    <model>Aventador J</model>
+    <model>Huracán LP 610-4</model>
+    <model>Centenario LP 770-4</model>
+    <model>Aventador SVJ</model>
+    <model>Huracán EVO</model>
+  </make>
+  <make name="Audi">
+    <model>RS 4</model>
+    <model>RS 6</model>
+    <model>S4</model>
+    <model>Sport quattro</model>
+    <model>R8 5.2</model>
+    <model>RS 3 Sportback</model>
+    <model>TT RS Coupe</model>
+    <model>RS 5 Coupe</model>
+    <model>RS 7 Sportback</model>
+    <model>R8 Coupé V10 plus 5.2 FSI quattro</model>
+  </make>
+  <make name="Mitsubishi">
+    <model>Eclipse GSX</model>
+    <model>FTO GP Version R</model>
+    <model>GTO</model>
+    <model>Lancer Evolution IX MR</model>
+    <model>Lancer Evolution VI GSR</model>
+    <model>Lancer Evolution VIII MR</model>
+    <model>Lancer Evolution X GSR</model>
+    <model>Galant VR-4</model>
+  </make>
+  <make name="Subaru">
+    <model>Impreza 22B-STi Version</model>
+    <model>IMPREZA WRX STI</model>
+    <model>Impreza WRX STI</model>
+    <model>WRX STI</model>
+    <model>BRZ</model>
+    <model>BRAT GL</model>
+  </make>
+  <make name="Mazda">
+    <model>Savanna RX-7</model>
+    <model>RX-7</model>
+    <model>RX-7 Spirit R Type-A</model>
+    <model>MX-5 Miata</model>
+    <model>#55 Mazda 787B</model>
+    <model>RX-8 R3</model>
+    <model>MX-5</model>
+    <model>323 GT-R</model>
+  </make>
+  <make name="Ford">
+    <model>Ford GT</model>
+    <model>SVT Cobra R</model>
+    <model>Focus RS</model>
+    <model>Mustang GT Coupe</model>
+    <model>#2 GT40 MkII Le Mans</model>
+    <model>Mustang Shelby GT500</model>
+    <model>GT40 Mk I</model>
+  </make>
+  <make name="Volkswagen">
+    <model>Corrado VR6</model>
+    <model>Golf Gti 16v Mk2</model>
+    <model>Golf R32</model>
+    <model>Beetle</model>
+    <model>Golf R</model>
+    <model>Scirocco R</model>
+    <model>#1107 Desert Dingo Racing Stock Bug</model>
+  </make>
+  <make name="Dodge">
+    <model>Stealth R/T Turbo</model>
+    <model>Viper GTS ACR</model>
+    <model>Charger R/T</model>
+    <model>Challenger R/T</model>
+    <model>Coronet Super Bee</model>
+    <model>Challenger SRT Demon</model>
+    <model>Viper SRT10 ACR</model>
+  </make>
+  <make name="Aston Martin">
+    <model>V12 Vanquish</model>
+    <model>DB5</model>
+    <model>One-77</model>
+    <model>DBS</model>
+    <model>Vantage GT12</model>
+    <model>DB11</model>
+    <model>Vulcan</model>
+    <model>Valhalla Concept Car</model>
+  </make>
+  <make name="McLaren">
+    <model>F1 GT</model>
+    <model>12C Coupe</model>
+    <model>P1</model>
+    <model>650S Coupe</model>
+    <model>720S Coupe</model>
+    <model>Senna</model>
+    <model>720S Spider</model>
+    <model>Senna GTR</model>
+  </make>
+  <make name="Jaguar">
+    <model>E-type</model>
+    <model>XJ220</model>
+    <model>D-Type</model>
+    <model>F-TYPE R Coupé</model>
+    <model>XKR-S GT</model>
+    <model>Sport XJR-15</model>
+  </make>
+  <make name="Shelby">
+    <model>Cobra 427 S/C</model>
+    <model>Cobra Daytona Coupe</model>
+  </make>
+  <make name="Lotus">
+    <model>Elan Sprint</model>
+    <model>Esprit V8</model>
+    <model>Type 49</model>
+    <model>340R</model>
+    <model>3-Eleven</model>
+  </make>
+  <make name="Bugatti">
+    <model>EB110 Super Sport</model>
+    <model>Veyron Super Sport</model>
+    <model>Type 35 C</model>
+    <model>Chiron</model>
+    <model>Divo</model>
+  </make>
+  <make name="Maserati">
+    <model>MC12</model>
+    <model>300 S</model>
+    <model>Ghibli S Q4</model>
+    <model>Ghibli Cup</model>
+    <model>A6GCS/53 PininFarina Berlinetta</model>
+  </make>
+  <make name="Vauxhall">
+    <model>Astra VXR</model>
+    <model>Lotus Carlton</model>
+    <model>Monaro VXR</model>
+    <model>Corsa VXR</model>
+  </make>
+  <make name="Acura">
+    <model>Integra Type R</model>
+    <model>RSX Type-S</model>
+    <model>NSX</model>
+    <model>#6 ARX-05 DPi</model>
+  </make>
+  <make name="Lancia">
+    <model>Delta HF Integrale EVO</model>
+  </make>
+  <make name="Renault">
+    <model>Sport Clio V6</model>
+    <model>5 Turbo</model>
+    <model>Clio Williams</model>
+    <model>Mégane R26.R</model>
+    <model>Megane R.S.</model>
+    <model>8 Gordini</model>
+  </make>
+  <make name="Eagle">
+    <model>Talon TSi Turbo</model>
+  </make>
+  <make name="Buick">
+    <model>GSX</model>
+    <model>Regal GNX</model>
+  </make>
+  <make name="Pontiac">
+    <model>Firebird Trans Am SD-455</model>
+    <model>GTO Judge</model>
+    <model>Firebird Trans Am</model>
+  </make>
+  <make name="AMC">
+    <model>Javelin AMX</model>
+    <model>Rebel The Machine</model>
+  </make>
+  <make name="Plymouth">
+    <model>Cuda 426 HEMI</model>
+    <model>GTX 426 HEMI</model>
+    <model>Belvedere</model>
+  </make>
+  <make name="Holden">
+    <model>Monaro GTS 327</model>
+    <model>Torana A9X</model>
+    <model>HQ Monaro GTS 350</model>
+  </make>
+  <make name="Alfa Romeo">
+    <model>8C Competizione</model>
+    <model>Giulia Sprint GTA Stradale</model>
+    <model>33 Stradale</model>
+    <model>Giulietta Quadrifoglio Verde</model>
+    <model>4C</model>
+    <model>Giulia Quadrifoglio</model>
+  </make>
+  <make name="Bentley">
+    <model>#7 Team Bentley Speed 8</model>
+    <model>8 Litre</model>
+    <model>#17 M-Sport Bentley Continental GT3</model>
+    <model>Continental Supersports</model>
+    <model>Blower 4-1/2 Litre Supercharged</model>
+    <model>Bentayga</model>
+    <model>Turbo R</model>
+  </make>
+  <make name="Infiniti">
+    <model>G35 Coupe</model>
+    <model>IPL G Coupe</model>
+    <model>Q50 Eau Rouge</model>
+  </make>
+  <make name="Saleen">
+    <model>S7</model>
+    <model>S1</model>
+  </make>
+  <make name="TVR">
+    <model>Sagaris</model>
+    <model>Griffith</model>
+  </make>
+  <make name="HSV">
+    <model>GTS</model>
+    <model>GEN-F GTS</model>
+    <model>Limited Edition GEN-F GTS Maloo</model>
+  </make>
+  <make name="Koenigsegg">
+    <model>One:1</model>
+    <model>Agera RS</model>
+    <model>Jesko</model>
+  </make>
+  <make name="Pagani">
+    <model>Zonda Cinque Roadster</model>
+    <model>Huayra</model>
+    <model>Huayra BC</model>
+  </make>
+  <make name="KTM">
+    <model>X-Bow R</model>
+    <model>X-Bow GT4</model>
+  </make>
+  <make name="Lexus">
+    <model>LFA</model>
+    <model>GS350 F Sport</model>
+    <model>RC F</model>
+    <model>IS 350 F Sport</model>
+  </make>
+  <make name="Cadillac">
+    <model>XTS Limousine</model>
+    <model>ATS-V</model>
+    <model>CTS-V Sedan</model>
+    <model>#3 Corvette Racing Corvette C7.R</model>
+  </make>
+  <make name="SRT">
+    <model>Viper GTS</model>
+  </make>
+  <make name="Zenvo">
+    <model>ST1</model>
+    <model>TSR-S</model>
+  </make>
+  <make name="Spania GTA">
+    <model>GTA Spano</model>
+  </make>
+  <make name="W Motors">
+    <model>Lykan HyperSport</model>
+  </make>
+  <make name="Ariel">
+    <model>Atom 500 V8</model>
+    <model>Nomad</model>
+  </make>
+  <make name="Caterham">
+    <model>Superlight R500</model>
+  </make>
+  <make name="Abarth">
+    <model>Fiat 131</model>
+    <model>595 esseesse</model>
+    <model>695 Biposto</model>
+    <model>124 Spider</model>
+  </make>
+  <make name="MINI">
+    <model>Cooper S</model>
+    <model>John Cooper Works GP</model>
+  </make>
+  <make name="Citroen">
+    <model>DS 3 Racing</model>
+  </make>
+  <make name="Volvo">
+    <model>242 Turbo Evolution</model>
+    <model>850 R</model>
+    <model>V60 Polestar</model>
+  </make>
+  <make name="Alpine">
+    <model>A110 1600s</model>
+    <model>GTA Le Mans</model>
+    <model>A110</model>
+  </make>
+  <make name="MG">
+    <model>MGA Twin-Cam</model>
+    <model>MGB GT</model>
+  </make>
+  <make name="Austin-Healey">
+    <model>3000 MkIII</model>
+    <model>Sprite MkI</model>
+  </make>
+  <make name="Chaparral">
+    <model>#66 Chaparral Cars 2E</model>
+  </make>
+  <make name="Auto Union">
+    <model>Type D</model>
+  </make>
+  <make name="Peugeot">
+    <model>#3 Peugeot Talbot Sport 905 EVO 1C</model>
+    <model>308 GTI</model>
+    <model>#7 DG Sport Compétition 308</model>
+  </make>
+  <make name="Donkervoort">
+    <model>D8 GTO</model>
+  </make>
+  <make name="Radical">
+    <model>RXC Turbo</model>
+  </make>
+  <make name="Ultima">
+    <model>Evolution Coupe 1020</model>
+  </make>
+  <make name="AMG Transport Dynamics">
+    <model>M12S Warthog CST</model>
+  </make>
+  <make name="Brabham">
+    <model>BT24</model>
+    <model>BT62</model>
+  </make>
+  <make name="Matra-Simca">
+    <model>Equipe MS650 Tour de France</model>
+  </make>
+  <make name="Morgan">
+    <model>Aero GT</model>
+  </make>
+  <make name="ATS">
+    <model>GT</model>
+  </make>
+  <make name="RAESR">
+    <model>Tachyon Speed</model>
+  </make>
+  <make name="Apollo">
+    <model>Intensa Emozione</model>
+  </make>
+  <make name="Italdesign">
+    <model>DaVinci Concept</model>
+  </make>
+  <make name="Elemental">
+    <model>Rp1</model>
+  </make>
+  <make name="NIO">
+    <model>EP9</model>
+  </make>
+  <make name="Automobili Pininfarina">
+    <model>Battista</model>
+  </make>
+  <make name="Hennessey">
+    <model>Camaro Exorcist</model>
+  </make>
+  <make name="Ginetta">
+    <model>G55 GT4</model>
+    <model>G40 Junior</model>
+  </make>
+</cars>
+
+
+
+
+
+
+

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controllers.RequestFuelController"
+            style="-fx-background-color: linear-gradient(to bottom, #f0f4f8, #d9e2ec);">
+
+  <!-- TOP BAR -->
+  <top>
+    <HBox spacing="10" alignment="CENTER_LEFT"
+          style="-fx-background-color: #2d6a4f; -fx-padding: 10;">
+      <Text text="Request Fuel" style="-fx-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+      <Pane HBox.hgrow="ALWAYS"/> <!-- pushes Logout button to right -->
+      <Button text="Logout" onAction="#onLogout"
+              style="-fx-background-color: #e63946; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    </HBox>
+  </top>
+
+  <!-- CENTER CONTENT -->
+  <center>
+    <VBox spacing="15" style="-fx-padding: 15;">
+
+      <!-- Make & Model Row -->
+      <HBox spacing="15">
+        <VBox spacing="5">
+          <Label text="Make" style="-fx-font-weight: bold;"/>
+          <ComboBox fx:id="cbMake" style="-fx-background-color: white;"/>
+        </VBox>
+        <VBox spacing="5">
+          <Label text="Model" style="-fx-font-weight: bold;"/>
+          <ComboBox fx:id="cbModel" style="-fx-background-color: white;"/>
+        </VBox>
+      </HBox>
+
+      <!-- Request Fuel Button -->
+      <Button text="Request Fuel" onAction="#onRequestFuel"
+              style="-fx-background-color: #1d3557; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 8 15 8 15;"/>
+
+      <!-- Details Text Area -->
+      <TextArea fx:id="taDetails" prefRowCount="6"
+                style="-fx-control-inner-background: #ffffff; -fx-border-color: #1d3557; -fx-border-radius: 5;"/>
+
+      <!-- Refresh Button -->
+      <Button fx:id="btnRefreshPrices" text="Refresh Prices"
+              style="-fx-background-color: #457b9d; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+      <!-- Price Info -->
+      <Text fx:id="txtPriceInfo" style="-fx-fill: #1d3557; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+    </VBox>
+  </center>
+
+</BorderPane>
